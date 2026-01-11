@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=ccleanerlinux
+Comment=Free up space and clean system caches
+Exec="/home/rodolfo/Documentos/Antigravity/LImpiador /cleaner_gui.py"
+Icon=user-trash
+Terminal=false
+Type=Application
+Categories=Utility;
